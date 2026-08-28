@@ -1,0 +1,9 @@
+# Runtime state, never source
+auth.dat
+position.json
+widget.log
+browser-profile/
+
+# Local scratch
+*.bak
+*.png
